@@ -8,8 +8,10 @@ You'll find here some [link(s)](https://en.wikipedia.org/wiki/Hyperlink) to acce
 [Inkscape](https://inkscape.org/en/)  
 
 ## 3D Modelling
-(FR) ![Choisir un software](http://fablab-fribourg.ch/wp-content/uploads/2014/04/choisirCAOsoftware_vPortable.svg)
+(FR) [Choisir un software](http://fablab-fribourg.ch/wp-content/uploads/2014/04/choisirCAOsoftware_vPortable.svg)
+
 (EN) TO DO!
+
 # 3D model database
 [Thingiverse](https://www.thingiverse.com/)
 
